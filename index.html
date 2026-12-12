@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Space Racer · CS405 Project 2</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": {
+    "three": "./vendor/three.webgpu.js",
+    "three/webgpu": "./vendor/three.webgpu.js",
+    "three/tsl": "./vendor/three.tsl.js",
+    "three/addons/": "./vendor/addons/"
+} }
+</script>
+</head>
+<body>
+<div id="hud">
+  <div id="topLeft">
+    <div id="lives"></div>
+    <div class="label">SCORE</div><div id="score">0</div>
+  </div>
+  <div id="topRight">
+    <div class="label">DISTANCE TO PLANET</div>
+    <div id="distText">0</div>
+  </div>
+</div>
+<div id="screen"></div>
+<div id="err"></div>
+<script>
+  const fail = e => { const el = document.getElementById('err'); el.style.display = 'block'; el.textContent += (e && (e.stack || e.message || e)) + '\n'; };
+  addEventListener('error', e => fail(e.error || e.message));
+  addEventListener('unhandledrejection', e => fail(e.reason));
+  if (location.protocol === 'file:') fail('Open the game through a web server (see README): ES modules do not load from file://');
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
