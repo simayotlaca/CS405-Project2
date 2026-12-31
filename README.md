@@ -1,8 +1,10 @@
 # Space Racer
 
-Fly through an asteroid field and reach the planet before you run out of lives.
+Dodge asteroids and shoot your way to the planet in this 3D browser game.
 
-**[Play in browser](https://simayotlaca.github.io/space-racer/)** · Press **Enter** to start. You'll need a keyboard.
+- **[Play in your browser](https://simayotlaca.github.io/space-racer/)** · Press **Enter** to start. You'll need a keyboard.
+- **[Watch 20 seconds of gameplay](https://simayotlaca.github.io/space-racer/assets/gameplay.mp4)** · See the switch from chase view to the cockpit.
+- **Code** · [Camera transitions](src/cameras.js) and [flight, lasers and collisions](src/game.js)
 
 <p align="center">
   <a href="screenshots/chase_view.png"><img src="screenshots/chase_view.png" width="100%" alt="Chase view of the ship flying between asteroids toward the planet"></a><br>
@@ -51,7 +53,11 @@ Press **G** during play to enter God mode. The ship, asteroids and shots freeze 
 | 3.3 - Multi-pass post-processing | [main.js](src/main.js) `pass()`, `bloom()`, `frame()` | Bloom makes the engines glow and the vignette darkens the corners. Hold W to see the blur above 70 m/s. The edges flash red when you lose a life. |
 | 3.3 - Instancing | [asteroids.js](src/asteroids.js) `makeAsteroids()`, `update()` | All 96 asteroids share one rock geometry in an `InstancedMesh`. Each has its own size, rotation and colour. Some also drift back and forth. |
 
-## What I reused
+## What I built
+
+I built the ship in Three.js, added laser fire and asteroid collisions, and set up the chase and cockpit views. The camera follows a curve relative to the ship, so you can keep steering while switching views.
+
+## What I adapted from class
 
 I started with the Week 9 race game. I adapted the game loop, keyboard controls, free camera, random number generator and noise function from `race/lib.js`. I used the car example to see how to attach the parts of the ship. I followed the tyre wall example for the asteroids.
 
