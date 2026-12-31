@@ -1,22 +1,25 @@
-# CS405 Project 2 - Space Racer
+# Space Racer
 
-Simay Otlaca - 30804
+Fly through an asteroid field and reach the planet before you run out of lives.
 
-[GitHub repository](https://github.com/simayotlaca/CS405-Project2)
+<p align="center">
+  <a href="screenshots/chase_view.png"><img src="screenshots/chase_view.png" width="100%" alt="Chase view of the ship flying between asteroids toward the planet"></a><br>
+  <a href="screenshots/laser_hit.png"><img src="screenshots/laser_hit.png" width="49%" alt="A laser hit destroys an asteroid at high speed"></a>&nbsp;<a href="screenshots/cockpit_view.png"><img src="screenshots/cockpit_view.png" width="49%" alt="The planet fills the cockpit view on the final approach"></a>
+</p>
+
+<details>
+<summary>More screenshots</summary>
+
+<p align="center">
+  <a href="screenshots/intro.png"><img src="screenshots/intro.png" width="100%" alt="Side view of the ship during the opening flight"></a><br>
+  <a href="screenshots/start_screen.png"><img src="screenshots/start_screen.png" width="49%" alt="Start screen with keyboard controls"></a>&nbsp;<a href="screenshots/laser_and_flames.png"><img src="screenshots/laser_and_flames.png" width="49%" alt="Laser fire and engine flames on the way to the planet"></a>
+</p>
+
+</details>
 
 You start with three lives. To win, get within 900 m of the planet’s centre before you run out of lives. The HUD shows how far you are from that finish zone, starting at 6.10 km.
 
 You get one point for each asteroid you destroy with the laser. A crash costs one life. If you survive, the ship blinks for two seconds and you’re safe from further damage while it blinks.
-
-## How to run
-
-Open a terminal in the `space-racer` folder that contains `index.html`. Run this command with Python 3.
-
-```sh
-python3 -m http.server 8405 --bind 127.0.0.1
-```
-
-Then open <http://127.0.0.1:8405/> in Chrome or Edge with WebGPU support. The Three.js files are already in `vendor`. You can stop the server with **Ctrl+C**.
 
 ## Controls
 
@@ -73,3 +76,15 @@ I built the models in Three.js. The ship and the asteroids use the UVs that come
 | `fx_explosion.png` | I made the explosion with Codex, then cropped and resized it to 512 × 512 pixels. | OpenAI Terms of Use |
 
 Three.js r187 and BloomNode came from the Week 9 `vendor` folder. Both use the [MIT licence](vendor/LICENSE-three.txt).
+
+## How to run
+
+Open a terminal in the `space-racer` folder that contains `index.html`. Run this command with Python 3.
+
+```sh
+python3 -m http.server 8405 --bind 127.0.0.1
+```
+
+Then open <http://127.0.0.1:8405/> in Chrome or Edge with WebGPU support. The Three.js files are already in `vendor`. You can stop the server with **Ctrl+C**.
+
+Made for CS405 Computer Graphics at Sabancı University.
