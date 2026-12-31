@@ -2,6 +2,8 @@
 
 Fly through an asteroid field and reach the planet before you run out of lives.
 
+**[Play in browser](https://simayotlaca.github.io/space-racer/)** · Press **Enter** to start. You'll need a keyboard.
+
 <p align="center">
   <a href="screenshots/chase_view.png"><img src="screenshots/chase_view.png" width="100%" alt="Chase view of the ship flying between asteroids toward the planet"></a><br>
   <a href="screenshots/laser_hit.png"><img src="screenshots/laser_hit.png" width="49%" alt="A laser hit destroys an asteroid at high speed"></a>&nbsp;<a href="screenshots/cockpit_view.png"><img src="screenshots/cockpit_view.png" width="49%" alt="The planet fills the cockpit view on the final approach"></a>
@@ -77,7 +79,7 @@ I built the models in Three.js. The ship and the asteroids use the UVs that come
 
 Three.js r187 and BloomNode came from the Week 9 `vendor` folder. Both use the [MIT licence](vendor/LICENSE-three.txt).
 
-## How to run
+## Run locally
 
 Open a terminal in the `space-racer` folder that contains `index.html`. Run this command with Python 3.
 
